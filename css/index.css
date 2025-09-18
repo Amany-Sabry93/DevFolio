@@ -1,0 +1,314 @@
+/*================ global settings================ */
+:root {
+    --main-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --color-white: rgb(255, 255, 255);
+    --color-black: rgb(30, 30, 30);
+    --color-grey: rgb(78, 78, 78);
+    --color-sky: rgb(0, 120, 255);
+    --color-form: rgb(33, 37, 41);
+    --color-lightsky: rgb(205, 225, 248);
+
+}
+
+body {
+    font-family: var(--main-font);
+    background-color: rgb(245, 245, 245);
+    scroll-behavior: smooth;
+}
+
+/* ====================================================== */
+/* scroll */
+html {
+    scroll-padding: 74px;
+}
+
+
+
+/*================== nav============================== */
+.navbar-brand {
+    color: var(--color-white);
+}
+
+
+.nav-link {
+    color: var(--color-white);
+    transition: all 1s;
+}
+
+.nav-link:hover {
+    border-bottom: 2px solid white;
+
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--color-white);
+}
+
+/* ===================================== */
+
+/* ===============header===============  */
+#home {
+    background-image: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url(./../Imaags/imgi_12_hero-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+#home h1 {
+    font-size: 72px;
+}
+
+/* ========================================== */
+/*===================== about===================== */
+
+/* left side of about */
+.about-list span {
+    color: var(--color-black);
+}
+
+.card-rate .title {
+    color: var(--color-black);
+}
+
+.card-rate .HTML-scale {
+    width: 100%;
+    height: 12px;
+    background-image: linear-gradient(to right, var(--color-sky) 0% 85%, var(--color-lightsky) 85%);
+}
+
+.card-rate .CSS3-scale {
+    width: 100%;
+    height: 12px;
+    background-image: linear-gradient(to right, var(--color-sky) 0% 75%, var(--color-lightsky) 75%);
+}
+
+.card-rate .PHP-scale {
+    width: 100%;
+    height: 12px;
+    background-image: linear-gradient(to right, var(--color-sky) 0% 50%, var(--color-lightsky) 50%);
+}
+
+.card-rate .JAVASCRIPT-scale {
+    width: 100%;
+    height: 12px;
+    background-image: linear-gradient(to right, var(--color-sky) 0% 90%, var(--color-lightsky) 90%);
+}
+
+/* right side of about */
+
+.about-article h5 {
+    position: relative;
+}
+
+.about-article h5::after {
+    content: '';
+    width: 100px;
+    height: 3px;
+    background-color: var(--color-sky);
+    position: absolute;
+    top: 50px;
+    left: 0;
+}
+
+
+
+/* ====================================== */
+/* ================Services============= */
+/* Services-header */
+.header h3 {
+    font-size: 48px;
+    color: var(--color-black);
+}
+
+.header {
+    position: relative;
+}
+
+.header ::after {
+    content: '';
+    width: 45px;
+    height: 5px;
+    background-color: var(--color-sky);
+    position: absolute;
+    top: 110px;
+    left: 48%;
+}
+
+/* Services-icons*/
+.icon-circle {
+
+    width: 150px;
+    height: 150px;
+    border: 10px solid var(--color-sky);
+    border-radius: 50%;
+    transition: all 1s;
+}
+
+#Services .inner:hover .icon-circle {
+    background-color: var(--color-sky);
+    border-color: var(--color-lightsky);
+}
+
+/* Services-rates */
+#Services .Services-rates {
+    background-image: linear-gradient(rgba(0, 120, 255, .5), rgba(0, 120, 255, .5)), url(./../Imaags/imgi_13_counters-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    min-height: 70vh;
+}
+
+.icon-rate {
+    width: 90px;
+    height: 90px;
+    border: 10px solid var(--color-lightsky);
+    border-radius: 50%;
+
+}
+
+/* ====================================================*/
+/*========= work(portfolio)==== =================*/
+.portfolio-content h3 {
+    color: var(--color-black);
+}
+
+.portfolio-content span {
+    color: var(--color-sky);
+}
+
+.portfolio-icon i {
+    width: 50px;
+    height: 50px;
+    border: 3px solid var(--color-sky);
+    border-radius: 50%;
+}
+
+#portfolio img {
+    transition: all 1s;
+}
+
+#portfolio .inner {
+    overflow: hidden;
+}
+
+#portfolio .inner:hover img {
+    transform: scale(1.2);
+}
+
+/* carousel part */
+#portfolio .carousel-part {
+    min-height: 90vh;
+    background-image: linear-gradient(rgba(0, 120, 255, .5), rgba(0, 120, 255, .5)), url(./../Imaags/imgi_14_overlay-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+}
+
+.carousel-indicators [data-bs-target] {
+
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+/* ================================================ */
+
+/* ===================blog========================== */
+.card-head {
+    background-color: var(--color-sky);
+    font-size: 11px;
+    transform: translateY(-50%);
+}
+
+.card-content h3 a {
+    color: var(--color-black);
+    transition: all 1s;
+
+}
+
+.card-content h3:hover a {
+    color: var(--color-sky);
+}
+
+.card-author a img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.card-author {
+    transform: translateX(-25%);
+}
+
+.post-time {
+    transform: translate(50%, 15%);
+}
+
+.card-author span {
+    color: var(--color-black);
+    transition: all 1s;
+}
+
+.card-author:hover span {
+    color: var(--color-sky);
+}
+
+/* ================================================= */
+/* ================contact========================== */
+#contact {
+    min-height: 110vh;
+    background-image: linear-gradient(rgba(0, 120, 255, .5), rgba(0, 120, 255, .5)), url(./../Imaags/imgi_14_overlay-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+
+}
+
+/* contact header */
+.contact-head h5 {
+    position: relative;
+    color: var(--color-black);
+}
+
+.contact-head h5::after {
+    content: '';
+    width: 100px;
+    height: 3px;
+    background-color: var(--color-sky);
+    position: absolute;
+    top: 50px;
+    left: 0;
+}
+
+.right-content p {
+    color: var(--color-grey);
+}
+
+.right-content p span {
+    color: var(--color-sky);
+}
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    border: 3px solid var(--color-sky);
+    border-radius: 50%;
+    transition: all 1s;
+
+}
+
+.contact-icon:hover {
+    background-color: var(--color-sky);
+    color: white;
+}
+
+/* left side */
+.form-button {
+    background-color: var(--color-sky);
+}
+
+
+/* ================================================ */
+/* footer */
+.footer {
+    background-color: rgb(0, 98, 211);
+
+}
+/* ============================================ */
